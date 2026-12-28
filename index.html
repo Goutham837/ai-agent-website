@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SmartAgent</title>
+<style>
+body{font-family:Arial;text-align:center;background:#e0f2fe;padding:30px}
+h1{color:#0284c7}
+#chat{background:white;width:350px;margin:auto;padding:20px;border-radius:10px;text-align:left;height:250px;overflow:auto}
+input{width:260px;padding:10px}
+button{padding:10px;background:#0284c7;color:white;border:none}
+</style>
+</head>
+<body>
+
+<h1>SmartAgent</h1>
+<p>AI Agent for your business. Works 24/7.</p>
+<p>Price: Rs.999/month | Free Demo Available</p>
+
+<div id="chat">
+<p><b>Bot:</b> Hello! Ask me about price or demo.</p>
+</div>
+<br>
+<input id="msg" placeholder="Type here">
+<button onclick="send()">Send</button>
+
+<script>
+function send(){
+  let text=document.getElementById("msg").value;
+  let chat=document.getElementById("chat");
+  chat.innerHTML+="<p><b>You:</b> "+text+"</p>";
+
+  let reply="I can help with price and demo.";
+  if(text.includes("price")) reply="Price is Rs.999 per month.";
+  if(text.includes("demo")) reply="Please give your phone number for demo.";
+  if(text.includes("hi")) reply="Hello! How can I help you?";
+
+  chat.innerHTML+="<p><b>Bot:</b> "+reply+"</p>";
+  document.getElementById("msg").value="";
+}
+</script>
+
+</body>
+</html>
