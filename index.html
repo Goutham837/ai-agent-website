@@ -33,6 +33,9 @@ function send(){
   if(text.includes("price")) reply="Price is Rs.999 per month.";
   if(text.includes("demo")) reply="Please give your phone number for demo.";
   if(text.includes("hi")) reply="Hello! How can I help you?";
+  if(text.includes("location")) reply="We are in Kothagudem.";
+  if(text.includes("time")) reply="We are open 9 AM to 9 PM.";
+  if(text.includes("contact")) reply="Please call us for details.";
 
   chat.innerHTML+="<p><b>Bot:</b> "+reply+"</p>";
   document.getElementById("msg").value="";
